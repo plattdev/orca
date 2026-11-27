@@ -519,7 +519,7 @@ img {
     position: absolute;
     left: 50%;
     z-index: 2;
-    width: min(620px, 88dvw);
+    width: min(720px, 88dvw);
     transform: translateX(-50%);
     text-align: center;
     text-shadow: 0 1px 12px rgba(246, 243, 236, 0.92);
@@ -532,7 +532,7 @@ img {
 
 .hero__content--bottom {
     bottom: clamp(66px, 11.8dvh, 118px);
-    width: min(500px, 82dvw);
+    width: min(580px, 84dvw);
 }
 
 @keyframes hero-appear {
@@ -549,7 +549,7 @@ img {
 
 .hero__title {
     font-family: var(--font-display);
-    font-size: clamp(1.9rem, 1.25rem + 2.5dvw, 3.6rem);
+    font-size: clamp(2.25rem, 1.5rem + 3dvw, 4.4rem);
     font-weight: 900;
     line-height: 1.1;
     text-wrap: balance;
@@ -566,7 +566,7 @@ img {
 
 .hero__subtitle {
     font-family: var(--font-mono);
-    font-size: clamp(0.76rem, 0.68rem + 0.28dvw, 0.94rem);
+    font-size: clamp(0.88rem, 0.78rem + 0.35dvw, 1.12rem);
     color: var(--color-ocean-200);
     font-weight: 500;
     letter-spacing: 0.12em;
@@ -576,7 +576,7 @@ img {
 }
 
 .hero__subtitle2 {
-    font-size: clamp(0.9rem, 0.82rem + 0.32dvw, 1.1rem);
+    font-size: clamp(1.02rem, 0.92rem + 0.4dvw, 1.32rem);
     color: var(--color-text-secondary);
     font-weight: 400;
     line-height: 1.55;

@@ -1541,7 +1541,15 @@
                     offset: 0.5,
                     debug: false
                 })
-                .onStepEnter(onSceneEnter);
+                .onStepEnter(onSceneEnter)
+                .onStepExit((response) => {
+                    if (response.index === 0 && response.direction === 'up') {
+                        document.querySelectorAll('.scene-nav__dot').forEach(dot => {
+                            dot.classList.remove('is-active');
+                        });
+                        currentScene = -1;
+                    }
+                });
 
             // Scroll progress
             window.addEventListener('scroll', updateProgress, { passive: true });
